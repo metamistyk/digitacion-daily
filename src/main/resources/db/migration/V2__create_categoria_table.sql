@@ -1,0 +1,6 @@
+CREATE TABLE categoria(
+    id              BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nombre          VARCHAR(100) NOT NULL UNIQUE,
+    descripcion     VARCHAR(200),
+    activo          BOOLEAN NOT NULL DEFAULT TRUE
+);
